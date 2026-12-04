@@ -1,13 +1,13 @@
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
-# renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
-ENV BASH_VERSION="5.3.9-r1"
-# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
+ENV BASH_VERSION="5.3.9-r2"
+# renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
 ENV CURL_VERSION="8.23.0-r0"
-# renovate: datasource=repology depName=alpine_3_24/iputils-ping versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/iputils-ping versioning=loose
 ENV IPUTILS_PING_VERSION="20250605-r2"
-# renovate: datasource=repology depName=alpine_3_24/kubernetes versioning=loose
-ENV KUBECTL_VERSION="1.36.1-r2"
+# renovate: datasource=repology depName=alpine_3_25/kubernetes versioning=loose
+ENV KUBECTL_VERSION="1.37.3-r0"
 
 ARG BUILD_DATE
 ARG REVISION
