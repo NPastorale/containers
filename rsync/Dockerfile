@@ -1,12 +1,12 @@
 FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
-# renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
-ENV BASH_VERSION="5.3.9-r1"
-# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
+ENV BASH_VERSION="5.3.9-r2"
+# renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
 ENV CURL_VERSION="8.23.0-r0"
-# renovate: datasource=repology depName=alpine_3_24/rsync versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/rsync versioning=loose
 ENV RSYNC_VERSION="3.5.2-r1"
-# renovate: datasource=repology depName=alpine_3_24/tzdata versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/tzdata versioning=loose
 ENV TZDATA_VERSION="2026f-r0"
 
 ARG BUILD_DATE
