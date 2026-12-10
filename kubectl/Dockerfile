@@ -7,7 +7,7 @@ ENV CURL_VERSION="8.23.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/iputils-ping versioning=loose
 ENV IPUTILS_PING_VERSION="20250605-r2"
 # renovate: datasource=repology depName=alpine_3_25/kubernetes versioning=loose
-ENV KUBECTL_VERSION="1.37.3-r0"
+ENV KUBECTL_VERSION="1.37.4-r0"
 
 ARG BUILD_DATE
 ARG REVISION
