@@ -3,7 +3,7 @@ FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e2
 # renovate: datasource=repology depName=alpine_3_25/bash versioning=loose
 ENV BASH_VERSION="5.3.9-r2"
 # renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
-ENV CURL_VERSION="8.23.0-r0"
+ENV CURL_VERSION="8.24.0-r0"
 # renovate: datasource=repology depName=alpine_3_25/iputils-ping versioning=loose
 ENV IPUTILS_PING_VERSION="20250605-r2"
 # renovate: datasource=repology depName=alpine_3_25/kubernetes versioning=loose
